@@ -42,6 +42,13 @@ sistemas reais: LLMs locais, RAG, guardrails e automação com agentes.
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
 </p>
 
+### Produtos digitais
+
+| Produto | O que é |
+|---|---|
+| **[Retail Rise](https://retailrise.com.br)** | WMS para supermercados e centros de distribuição — do recebimento à expedição, com app para coletores, controle FEFO, dashboards em tempo real e integração com o ERP TOTVS Consinco. |
+| **[Mais Selos](https://maisselos.com.br)** | Plataforma de selos digitais para supermercados — campanhas de fidelização com cartela digital, vouchers no app, CRM e integração via API com ERPs e PDVs. |
+
 ### Projetos
 
 Os projetos antigos deste perfil foram arquivados. Novos projetos open source serão publicados aqui em breve.
