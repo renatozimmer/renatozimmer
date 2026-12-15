@@ -75,6 +75,14 @@ Experiência em **arquitetura de sistemas, ERP, PDV, APIs e meios de pagamento**
 - **FIAP** — Pós-graduação em IA para Devs (2025 – 2026)
 - **Estácio** — Bacharelado em Tecnologia da Informação / Sistemas de Informação (2016 – 2025)
 
+### Fora do trabalho
+
+- 🏋️ **CrossFit em família** — treino junto com minhas filhas, Alice e Sophia.
+- 🏊 **Rumo ao triathlon full aos 40** — 3 anos de treino, mais 7 de preparação. No caminho: uma maratona de 42 km e mais de 4 km de natação.
+- 🏆 **Novembro de 2026** — 15 km de corrida, campeão da categoria Intermediário no campeonato interno de CrossFit e meu primeiro triathlon Sprint.
+- 🚴 **Ciclismo** há muitos anos, com provas de até 200 km em um dia.
+- 🏍️ **Apaixonado por motos** — viajo com minha esposa, Andressa, para Gramado e a Serra Catarinense.
+
 ---
 
 <p align="center"><sub>Aberto a posições de liderança em tecnologia, produto e engenharia.</sub></p>
